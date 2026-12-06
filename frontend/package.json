@@ -24,7 +24,7 @@
     "ace-builds": "^1.45.0",
     "csv-parse": "^7.0.2",
     "dayjs": "^1.11.23",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "epubjs": "^0.3.93",
     "filesize": "^11.0.26",
     "js-base64": "^3.9.4",
